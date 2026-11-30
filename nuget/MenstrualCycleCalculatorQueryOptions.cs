@@ -17,10 +17,10 @@ namespace APIVerve.API.MenstrualCycleCalculator
         public string Last_period { get; set; }
 
         /// <summary>
-        /// Average cycle length in days
+        /// Average cycle length in days (18-60; decimals such as 29.5 are rounded to the nearest whole day)
         /// </summary>
         [JsonProperty("cycle_length")]
-        public int? Cycle_length { get; set; }
+        public double? Cycle_length { get; set; }
 
         /// <summary>
         /// Average period duration in days

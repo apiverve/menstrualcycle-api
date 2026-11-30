@@ -68,7 +68,7 @@ namespace APIVerve.API.MenstrualCycleCalculator
         private static readonly Dictionary<string, ValidationRule> _validationRules = new Dictionary<string, ValidationRule>
         {
             { "last_period", new ValidationRule { Type = "string", Required = true, Format = "date" } },
-            { "cycle_length", new ValidationRule { Type = "integer", Required = false, Min = 21, Max = 35 } },
+            { "cycle_length", new ValidationRule { Type = "number", Required = false, Min = 18, Max = 60 } },
             { "period_length", new ValidationRule { Type = "integer", Required = false, Min = 2, Max = 10 } },
             { "cycles", new ValidationRule { Type = "integer", Required = false, Min = 1, Max = 12 } }
         };
