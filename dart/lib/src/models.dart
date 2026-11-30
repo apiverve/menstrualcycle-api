@@ -321,7 +321,7 @@ class MenstrualcycleDataAverages {
 
 class MenstrualcycleRequest {
   String lastPeriod;
-  int? cycleLength;
+  double? cycleLength;
   int? periodLength;
   int? cycles;
 

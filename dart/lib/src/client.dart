@@ -50,7 +50,7 @@ final _formatPatterns = {
 ///
 /// Parameters:
 /// * [lastPeriod] (required) - First day of last menstrual period (YYYY-MM-DD) [format: date]
-/// * [cycleLength] - Average cycle length in days [min: 21, max: 35]
+/// * [cycleLength] - Average cycle length in days (18-60; decimals such as 29.5 are rounded to the nearest whole day) [min: 18, max: 60]
 /// * [periodLength] - Average period duration in days [min: 2, max: 10]
 /// * [cycles] - Number of future cycles to calculate [min: 1, max: 12]
 class MenstrualcycleClient {
@@ -61,7 +61,7 @@ class MenstrualcycleClient {
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
     'last_period': ValidationRule(type: 'string', required: true, format: 'date'),
-    'cycle_length': ValidationRule(type: 'integer', required: false, min: 21, max: 35),
+    'cycle_length': ValidationRule(type: 'number', required: false, min: 18, max: 60),
     'period_length': ValidationRule(type: 'integer', required: false, min: 2, max: 10),
     'cycles': ValidationRule(type: 'integer', required: false, min: 1, max: 12),
   };

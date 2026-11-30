@@ -1,6 +1,6 @@
 # Menstrual Cycle Calculator API - Dart/Flutter Client
 
-Menstrual Cycle Calculator is a period tracker API that predicts future menstrual cycles, fertile windows, and ovulation dates from the last period date and the average cycle and period length.
+Menstrual Cycle Calculator is a period tracker API that predicts future menstrual cycles, fertile windows, and ovulation dates from the last period date and the average cycle and period length. Automated estimate; not medical advice.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_menstrualcycle.svg)](https://pub.dev/packages/apiverve_menstrualcycle)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_menstrualcycle: ^1.2.6
+  apiverve_menstrualcycle: ^1.2.7
 ```
 
 Then run:
