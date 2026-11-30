@@ -1,6 +1,6 @@
 # Menstrual Cycle Calculator API - Ruby Gem
 
-Menstrual Cycle Calculator is a period tracker API that predicts future menstrual cycles, fertile windows, and ovulation dates from the last period date and the average cycle and period length.
+Menstrual Cycle Calculator is a period tracker API that predicts future menstrual cycles, fertile windows, and ovulation dates from the last period date and the average cycle and period length. Automated estimate; not medical advice.
 
 ## Installation
 
